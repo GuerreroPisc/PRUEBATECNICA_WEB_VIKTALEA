@@ -1,0 +1,161 @@
+.estadoBadge {
+  display: inline-block;
+  padding: 0.2rem 0.625rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--warning-light);
+  color: var(--warning);
+}
+
+/* Create order modal layout */
+.createLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  min-height: 340px;
+}
+
+@media (max-width: 600px) {
+  .createLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sectionLabel {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--gray-500);
+  margin-bottom: 0.75rem;
+}
+
+.prodList {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--gray-200);
+  padding-right: 1.25rem;
+}
+
+.prodScroll {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.prodCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--gray-200);
+  border-radius: 7px;
+  gap: 0.5rem;
+}
+
+.prodInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.prodNombre {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--gray-800);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.prodMeta {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+}
+
+/* Order summary */
+.orderSummary {
+  display: flex;
+  flex-direction: column;
+}
+
+.emptyOrder {
+  font-size: 0.875rem;
+  color: var(--gray-400);
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.itemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+  overflow-y: auto;
+  max-height: 420px;
+}
+
+.orderItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: 0.625rem 0.75rem;
+  background: var(--gray-50);
+  border-radius: 7px;
+  border: 1px solid var(--gray-200);
+}
+
+.orderItemName {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--gray-700);
+}
+
+.orderItemControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cantidadInput {
+  width: 60px;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--gray-300);
+  border-radius: 5px;
+  font-size: 0.875rem;
+  text-align: center;
+  outline: none;
+}
+
+.cantidadInput:focus {
+  border-color: var(--primary);
+}
+
+.orderItemSubtotal {
+  flex: 1;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  text-align: right;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem;
+  background: var(--primary-light);
+  border-radius: 7px;
+  margin-top: 0.25rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.totalValue {
+  font-size: 1.125rem;
+}

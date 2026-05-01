@@ -1,0 +1,31 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--gray-300);
+  background: #fff;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: var(--gray-700);
+  transition: background 0.15s;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--gray-100);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.info {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
