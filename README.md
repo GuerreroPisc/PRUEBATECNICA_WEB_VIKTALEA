@@ -19,9 +19,9 @@ Aplicación web React que consume la API REST **ApiVIKTALEA** (ASP.NET Core 8). 
 
 1. Abre **SQL Server Management Studio (SSMS)**.
 2. Conéctate a tu instancia de SQL Server.
-3. Abre y ejecuta el script:
+3. Descomprimir ,Abrir y ejecutar el los script en el zipeado:
    ```
-   Api_VIKTALEA/Scripts/BD_VIKTALEA.sql
+   BD_VIKTALEA.zip
    ```
    Esto crea la base de datos `BD_VIKTALEA` con todas las tablas y datos de prueba.
 
@@ -31,7 +31,7 @@ Aplicación web React que consume la API REST **ApiVIKTALEA** (ASP.NET Core 8). 
 
 ### 2.1 Verificar la cadena de conexión
 
-Abre `Api_VIKTALEA/ApiVIKTALEA/ApiVIKTALEA/appsettings.json` y ajusta el servidor si tu instancia de SQL Server tiene un nombre distinto:
+Abre `PRUEBATECNICA_API_VIKTALEA/ApiVIKTALEA/ApiVIKTALEA/appsettings.json` y ajusta el servidor si tu instancia de SQL Server tiene un nombre distinto:
 
 ```json
 "ConnectionStrings": {
@@ -42,7 +42,7 @@ Abre `Api_VIKTALEA/ApiVIKTALEA/ApiVIKTALEA/appsettings.json` y ajusta el servido
 ### 2.2 Ejecutar
 
 ```bash
-cd Api_VIKTALEA/ApiVIKTALEA/ApiVIKTALEA
+cd PRUEBATECNICA_API_VIKTALEA/ApiVIKTALEA/ApiVIKTALEA
 dotnet run
 ```
 
